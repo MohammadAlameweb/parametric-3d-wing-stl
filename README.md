@@ -7,10 +7,10 @@ A pure-Python (`NumPy`) parametric 3D aerospace geometry generator that lofts wa
 ## Interactive 3D Viewport Previews
 
 ### Tapered Swept UAV Wing (NACA 2412 → 0010)
-[drone%20preview.png]
+<img src="drone%20preview.png" alt="Tapered Swept UAV Wing 3D Preview" width="100%">
 
 ### Von Kármán (LD-Haack) Supersonic Nosecone
-[nosecone%20preview.png]
+<img src="nosecone%20preview.png" alt="Von Kármán Supersonic Nosecone 3D Preview" width="100%">
 
 ## Generated Geometry Specifications
 
